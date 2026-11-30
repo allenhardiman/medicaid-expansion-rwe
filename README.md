@@ -70,9 +70,8 @@ The first run builds `data/processed/acs_analysis.parquet` from the raw extract
 ## Repository layout
 
 ```
-data/medicaid_expansion_states.csv     expansion dates (input)
-notebook/medicaid_expansion_analysis.ipynb   main analysis
-notebook/clean_ipums.ipynb, ipums_notebook.ipynb   earlier exploratory work
-outputs/                               figures
-stata_to_sql_cheatsheet.md             Stata → SQL reference notes
+data/medicaid_expansion_states.csv          expansion dates (input)
+notebook/medicaid_expansion_analysis.ipynb  full analysis
+outputs/                                    figures written by the notebook
+requirements.txt                            Python dependencies
 ```

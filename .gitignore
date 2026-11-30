@@ -228,3 +228,8 @@ data/processed/
 .tmp/
 .DS_Store
 .claude/
+
+# Local-only working files (not part of the published project)
+notebook/clean_ipums.ipynb
+notebook/ipums_notebook.ipynb
+stata_to_sql_cheatsheet.*
