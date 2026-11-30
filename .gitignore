@@ -223,3 +223,8 @@ data/processed/
 *.csv
 # keep the small Medicaid-expansion reference crosswalk under version control
 !data/medicaid_expansion_states.csv
+# Local environment / scratch
+.venv/
+.tmp/
+.DS_Store
+.claude/

@@ -1,0 +1,9 @@
+duckdb==2.0.1
+pandas==3.1.2
+numpy==2.4.6
+pyarrow==26.0.1
+matplotlib==3.11.2
+pyfixest==0.70.0
+csdid==0.4.5
+nbconvert==7.17.2
+ipykernel==7.4.0
